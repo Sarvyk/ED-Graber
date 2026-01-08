@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34902.65
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ED Grouper", "ED Grouper\ED Grouper.csproj", "{A5A6B3BC-7F85-4994-A4CE-86DA83ABF19B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A5A6B3BC-7F85-4994-A4CE-86DA83ABF19B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A5A6B3BC-7F85-4994-A4CE-86DA83ABF19B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A5A6B3BC-7F85-4994-A4CE-86DA83ABF19B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A5A6B3BC-7F85-4994-A4CE-86DA83ABF19B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DD023AB8-BFE8-42A8-82D1-39579A951FB0}
+	EndGlobalSection
+EndGlobal
