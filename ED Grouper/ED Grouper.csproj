@@ -49,27 +49,22 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="DopClasses\EditColumnsDGV.cs" />
-    <Compile Include="DopClasses\SortableBindingList.cs" />
     <Compile Include="Enums\Enums.cs" />
-    <Compile Include="Graber\Graber.cs" />
-    <Compile Include="FormOutputData.cs">
+    <Compile Include="Forms\FormOutputData.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FormOutputData.Designer.cs">
+    <Compile Include="Forms\FormOutputData.Designer.cs">
       <DependentUpon>FormOutputData.cs</DependentUpon>
     </Compile>
-    <Compile Include="ProductClasses\ListProduct.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <Compile Include="ProductClasses\Product.cs" />
-    <Compile Include="FormStationList.cs">
+    <Compile Include="Forms\FormStationList.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FormStationList.Designer.cs">
+    <Compile Include="Forms\FormStationList.Designer.cs">
       <DependentUpon>FormStationList.cs</DependentUpon>
     </Compile>
-    <EmbeddedResource Include="FormOutputData.resx">
+    <EmbeddedResource Include="Forms\FormOutputData.resx">
       <DependentUpon>FormOutputData.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
@@ -81,7 +76,7 @@
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
-    <EmbeddedResource Include="FormStationList.resx">
+    <EmbeddedResource Include="Forms\FormStationList.resx">
       <DependentUpon>FormStationList.cs</DependentUpon>
     </EmbeddedResource>
     <None Include="packages.config" />
@@ -98,5 +93,6 @@
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
+  <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

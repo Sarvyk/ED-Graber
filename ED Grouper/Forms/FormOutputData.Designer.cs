@@ -67,8 +67,6 @@
             this.dgvTable.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.dgvTable.Size = new System.Drawing.Size(1087, 347);
             this.dgvTable.TabIndex = 0;
-            this.dgvTable.DataSourceChanged += new System.EventHandler(this.dgvTable_DataSourceChanged);
-            this.dgvTable.CellFormatting += new System.Windows.Forms.DataGridViewCellFormattingEventHandler(this.dgvTable_CellFormatting);
             // 
             // contextMenu
             // 
@@ -83,7 +81,6 @@
             this.CopySystem.Name = "CopySystem";
             this.CopySystem.Size = new System.Drawing.Size(248, 22);
             this.CopySystem.Text = "Копировать название системы";
-            this.CopySystem.Click += new System.EventHandler(this.ToolStripMenuItem_Click);
             // 
             // PrintStation
             // 
@@ -91,7 +88,6 @@
             this.PrintStation.Size = new System.Drawing.Size(248, 22);
             this.PrintStation.Text = "Посмотреть станции с товаром";
             this.PrintStation.Visible = false;
-            this.PrintStation.Click += new System.EventHandler(this.ToolStripMenuItem_Click);
             // 
             // clbProduct
             // 
@@ -104,8 +100,6 @@
             this.clbProduct.Name = "clbProduct";
             this.clbProduct.Size = new System.Drawing.Size(1081, 169);
             this.clbProduct.TabIndex = 1;
-            this.clbProduct.SelectedIndexChanged += new System.EventHandler(this.clbProduct_SelectedIndexChanged);
-            this.clbProduct.DoubleClick += new System.EventHandler(this.clbProduct_DoubleClick);
             // 
             // gbFilter
             // 
@@ -141,7 +135,6 @@
             this.btnClearSelected.TabIndex = 4;
             this.btnClearSelected.Text = "Снять галочки";
             this.btnClearSelected.UseVisualStyleBackColor = true;
-            this.btnClearSelected.Click += new System.EventHandler(this.btnClearSelected_Click);
             // 
             // tbSearchProduct
             // 
@@ -149,7 +142,6 @@
             this.tbSearchProduct.Name = "tbSearchProduct";
             this.tbSearchProduct.Size = new System.Drawing.Size(243, 20);
             this.tbSearchProduct.TabIndex = 3;
-            this.tbSearchProduct.TextChanged += new System.EventHandler(this.tbSearchProduct_TextChanged);
             // 
             // label1
             // 
@@ -181,7 +173,6 @@
             this.btnUpdateData.TabIndex = 3;
             this.btnUpdateData.Text = "Обновить данные";
             this.btnUpdateData.UseVisualStyleBackColor = true;
-            this.btnUpdateData.Click += new System.EventHandler(this.btnUpdateData_Click);
             // 
             // tbSystem
             // 

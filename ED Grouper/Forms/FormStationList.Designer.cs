@@ -49,7 +49,6 @@
             this.dgvStations.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.dgvStations.Size = new System.Drawing.Size(800, 450);
             this.dgvStations.TabIndex = 0;
-            this.dgvStations.CellFormatting += new System.Windows.Forms.DataGridViewCellFormattingEventHandler(this.dgvStations_CellFormatting);
             // 
             // FormStationList
             // 
